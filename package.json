@@ -1,0 +1,16 @@
+{
+	"name": "@sydx/sympo-cli",
+	"version": "1.0.0",
+	"description": "sympo框架的CLI工具",
+	"keywords": [
+		"sympo",
+		"blog",
+		"astro"
+	],
+	"license": "ISC",
+	"author": "sydx",
+	"type": "module",
+	"dependencies": {
+		"yaml": "^2.9.0"
+	}
+}
