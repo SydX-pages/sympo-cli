@@ -35,6 +35,7 @@ pnpm-debug.log*
 # environment variables
 .env
 .env.production
+_config.yaml
 
 # sympo update merge artifacts
 .sympo/
@@ -44,10 +45,14 @@ pnpm-debug.log*
 
 # jetbrains setting folder
 .idea/
+
 `;
 
 export const toProjectName = (dir) => {
-  const name = path.basename(dir).toLowerCase().replace(/[^a-z0-9._-]+/g, "-");
+  const name = path
+    .basename(dir)
+    .toLowerCase()
+    .replace(/[^a-z0-9._-]+/g, "-");
 
   return name || "sympo-blog";
 };
