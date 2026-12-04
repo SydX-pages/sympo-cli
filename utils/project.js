@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 
-const isSympoProject = (dir = ".") =>
+export const isSympoProject = (dir = ".") =>
   fs.existsSync(path.join(dir, "_config.yaml")) &&
   fs.existsSync(path.join(dir, "astro.config.mjs")) &&
   fs.existsSync(path.join(dir, "src"));

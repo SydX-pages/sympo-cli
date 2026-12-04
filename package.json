@@ -1,6 +1,6 @@
 {
 	"name": "@sydx/sympo-cli",
-	"version": "1.0.0",
+	"version": "1.1.0",
 	"description": "sympo框架的CLI工具",
 	"keywords": [
 		"sympo",
@@ -12,5 +12,8 @@
 	"type": "module",
 	"dependencies": {
 		"yaml": "^2.9.0"
+	},
+	"bin": {
+		"sympo": "./bin/sympo.js"
 	}
 }
